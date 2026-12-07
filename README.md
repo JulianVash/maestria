@@ -1,2 +1,2 @@
 # maestria
-Repsoitorio para las fuentes y recursois de  las practicas adelantadas en la  maestria en Inteligencia artificial
+Repsoitorio para las fuentes y recursos de  las practicas adelantadas en la  maestria en Inteligencia artificial
