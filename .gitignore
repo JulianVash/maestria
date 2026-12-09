@@ -222,3 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 maestria.code-workspace
+.vscode/settings.json
